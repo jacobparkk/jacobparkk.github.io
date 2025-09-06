@@ -1,0 +1,344 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@400;600&display=swap');
+
+/* Reset default margins and set base font */
+body {
+  margin: 0;
+  font-family: 'Montserrat', system-ui, sans-serif;
+  line-height: 1.6;
+  color: #333;
+}
+
+/****************   Nav Section **********************/
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1f2937;
+  color: #fff;
+  padding: .75rem 1.25rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #e11d48;
+}
+
+/***********************  Footer Section   **************************/
+footer {
+  display: flex;
+  justify-content: center;
+  gap: .5rem;
+  background: #111827;
+  color: #fff;
+  padding: .75rem 0;
+  margin-top: 3rem;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #e11d48;
+}
+
+/*********** Splash Page ************************/
+header {
+  text-align: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+  padding: 4rem 1rem;
+  position: relative;
+}
+
+header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+header > * {
+  position: relative;
+  z-index: 2;
+}
+
+header h1 {
+  font-family: 'Roboto', sans-serif;
+  font-size: 3rem;
+  color: #698df1;
+  margin-bottom: .5rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+header img {
+  width: 25%;
+  max-width: 220px;
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+  margin: .75rem auto;
+  display: block;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.address {
+  font-style: italic;
+  opacity: .9;
+  font-size: 1.1rem;
+  margin: 1rem 0;
+}
+
+.tagline {
+  font-weight: 600;
+  margin-top: .25rem;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 1rem auto 0;
+}
+
+/************* Sections ********************/
+hr {
+  border: none;
+  border-top: 2px solid #e5e7eb;
+  margin: 2rem 0;
+}
+
+section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+section h3 {
+  font-family: 'Roboto', sans-serif;
+  color: #1d4ed8;
+  margin-top: 2rem;
+  margin-bottom: .5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  border-bottom: 2px solid #1d4ed8;
+  padding-bottom: 0.25rem;
+}
+
+section dl {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  row-gap: .25rem;
+  margin: 1rem 0;
+}
+
+section dt {
+  font-weight: 600;
+}
+
+section dd {
+  text-align: right;
+  margin: 0;
+  font-style: italic;
+  color: #666;
+}
+
+section ul {
+  list-style: square inside;
+  padding-left: 1rem;
+  margin: 1rem 0;
+}
+
+section li {
+  margin-bottom: 0.25rem;
+}
+
+section a {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+section a:hover {
+  color: #e11d48;
+  text-decoration: underline;
+}
+
+/**************   Projects   *****************/
+.three-col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.card {
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: .5rem;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,.15);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #1f2937;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 1.2rem;
+}
+
+.card img {
+  width: 100%;
+  border-radius: .5rem;
+  margin-bottom: 1rem;
+  height: 250px;
+  object-fit: contain;
+  background: #f8fafc;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Special styling for vertical images like mobile app screenshots */
+.card img.vertical-image {
+  height: 300px;
+  max-height: 300px;
+  object-fit: contain;
+  background: #f8fafc;
+}
+
+.card ul {
+  margin: 0.5rem 0;
+  padding-left: 1rem;
+}
+
+/**************   Responsiveness   *****************/
+@media (max-width: 680px) {
+    nav {
+      flex-direction: column;
+      gap: .5rem;
+      text-align: center;
+    }
+
+    .three-col {
+      grid-template-columns: 1fr;
+    }
+    
+    header h1 {
+      font-size: 2rem;
+    }
+    
+    header img {
+      width: 40%;
+      max-width: 150px;
+    }
+    
+    .address, .tagline {
+      font-size: 1rem;
+    }
+    
+    section {
+      padding: 0 0.5rem;
+    }
+}
+
+/**************   Contact Page   *****************/
+/* Contact page header styling */
+body h1:not(header h1) {
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+  color: #698df1;
+  font-size: 2.5rem;
+  margin: 2rem auto 1rem;
+  max-width: 600px;
+  text-shadow: 2px 2px 4px rgba(117, 117, 117, 0.5);
+  font-weight: 700;
+}
+
+/* Contact page description paragraphs */
+body > p {
+  text-align: center;
+  max-width: 600px;
+  margin: 0.5rem auto;
+  padding: 0 1rem;
+  color: #666;
+}
+
+body > p:first-of-type {
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+body > p:last-of-type {
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.one-col {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+input, textarea {
+  width: 100%;
+  padding: .5rem;
+  margin: .25rem 0 1rem 0;
+  border: 1px solid #d1d5db;
+  border-radius: .25rem;
+  font-family: inherit;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.1);
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  color: #374151;
+}
+
+button {
+  background: #1d4ed8;
+  color: #fff;
+  padding: .5rem 1rem;
+  border: none;
+  border-radius: .25rem;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+button:active {
+  background: #1e40af;
+}

@@ -1,117 +1,199 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jacob Park</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jacob Park — Software Engineer</title>
+  <meta name="description" content="Jacob Park, Computer Science student at the University of Georgia (May 2027). Full-stack and interactive 3D web developer.">
+  <link rel="preload" href="fonts/bricolage-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <nav>
-        <p>Jacob Park</p>
-        <p><a href="contact.html">Contact Jacob Park</a></p>
-      </nav>
-    <header>
-        <h1>Jacob Park</h1>
-        <img src="images/jacob_park_headshot.jpg" alt="Headshot of Jacob Park" style="width: 25%; height: 25%;">
-        <p class="address">2428 Strand Ave, Lawrenceville, GA 30043 • (404) 518-7820 • jyp20263@uga.edu</p>
-        <p class="tagline"> 
-            Passion for software engineering as well as hardware engineering, media, digital design, and music.
-        </p>
-    </header>
+  <a class="skip" href="#projects">Skip to projects</a>
 
-        <hr>
+  <header class="hero wrap">
+    <div class="hero-text">
+      <h1>Jacob <br>Park</h1>
+      <p class="lede">I'm a Computer Science student at the University of Georgia. I build full-stack web apps and interactive 3D experiences in the browser. Graduating May&nbsp;2027 and looking for software engineering roles.</p>
+      <ul class="contact">
+        <li><a href="mailto:jyp20263@uga.edu">jyp20263@uga.edu</a></li>
+        <li><a data-print="github.com/jacobparkk" href="https://github.com/jacobparkk" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a data-print="linkedin.com/in/jyparkk" href="https://www.linkedin.com/in/jyparkk" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a class="pill" href="Jacob_Park_CV.pdf" download>Download CV (PDF)</a></li>
+      </ul>
+    </div>
 
-        <section>
-            <h3>Education</h3>
-            <dl>
-                <dt>University of Georgia </dt>
-                <dd>GPA: 3.7</dd>
-                <dt>Bachelor of Science in Computer Science</dt>
-                <dd>May 2027</dd>
-            </dl>
-          </section>
+    <button class="puzzle" type="button" aria-label="Headshot of Jacob Park. Press to shuffle and solve the tiles again." title="Shuffle">
+      <span class="tile" style="--c:0;--r:0"></span>
+      <span class="tile" style="--c:1;--r:0"></span>
+      <span class="tile" style="--c:2;--r:0"></span>
+      <span class="tile" style="--c:0;--r:1"></span>
+      <span class="tile" style="--c:1;--r:1"></span>
+      <span class="tile" style="--c:2;--r:1"></span>
+      <span class="tile" style="--c:0;--r:2"></span>
+      <span class="tile" style="--c:1;--r:2"></span>
+      <span class="tile last" style="--c:2;--r:2"></span>
+    </button>
+    <img class="print-photo" src="images/headshot-2026.jpg" alt="">
+  </header>
 
-          <section>
-            <h3>Honors and Awards</h3>
-            <dl>
-              <dt>Dean's List</dt>
-              <dd>2023 - Present</dd>
-              <dt>Kimbo Foundation Scholarship</dt>
-              <dd>2023</dd>
-            </dl>
-          </section>
+  <main class="wrap">
 
-          <section>
-            <h3>Skills</h3>
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+
+      <div class="featured">
+        <article class="feature">
+          <h3><a href="https://github.com/jacobparkk/PokeEarth" target="_blank" rel="noopener">PokeEarth</a></h3>
+          <p class="stack">Next.js, React Three Fiber, Three.js, Zustand, Tailwind</p>
+          <p>A Google Earth–style explorer for a fictional game world. Start on a bird's-eye region map, pick a landmark, and drop into a walkable first-person 3D scene.</p>
+          <ul>
+            <li>Four interactive region maps with 82 pinned locations, pan/zoom/pinch and keyboard controls, and a dive-in transition to street level.</li>
+            <li>Custom first-person engine with collision, heightfield terrain, a day-sun model and water shaders. Nine walkable scenes so far.</li>
+            <li>Original soundtrack: a small audio generator I wrote produces 13 music loops and 19 ambience loops. Spatial audio and on-screen touch joystick for mobile.</li>
+          </ul>
+        </article>
+
+        <article class="feature">
+          <h3><a href="https://github.com/jacobparkk/3D-Rubiks-Cube-Trainer" target="_blank" rel="noopener">3D Rubik's Cube Trainer</a></h3>
+          <p class="stack">TypeScript, Three.js, Vite, GitHub Actions</p>
+          <p>A CFOP training tool where the cube's mathematics are completely independent of the 3D rendering.</p>
+          <ul>
+            <li>Exact 54-facelet model with face, slice and wide moves. Imported states are validated for piece uniqueness, corner twist, edge flip and permutation parity.</li>
+            <li>Recognizes cross, F2L slots and OLL/PLL cases. Exhaustive tests enumerate all 57 OLL and 21 PLL classes.</li>
+            <li>Quaternion-interpolated move animation, step and playback controls, timed splits, and CI that runs unit, integration and build checks on every push.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="more">
+        <article>
+          <h3><a href="https://github.com/jacobparkk/Sketch-mon" target="_blank" rel="noopener">Sketch-Mon</a></h3>
+          <p>One-minute drawing game: get a random creature from the PokéAPI, draw it from memory, then compare. Seeded daily challenge, shareable links, canvas drawing with pointer input, cached API calls and a tested game state machine.</p>
+          <p class="stack">React, TypeScript, Vite, Tailwind v4</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/jacobparkk/Poker-Odds" target="_blank" rel="noopener">Riverwise Poker Trainer</a></h3>
+          <p>Grew a Python odds script into a browser Texas Hold'em game. Best-of-seven hand evaluation with full kicker rules, live Monte Carlo equity (up to 12,000 trials) and a coaching mode that explains each recommended action.</p>
+          <p class="stack">JavaScript, Python</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/jacobparkk/sliding-block-puzzle" target="_blank" rel="noopener">Shift Sliding Puzzle</a></h3>
+          <p>3×3 to 5×5 boards with shuffles that are always solvable, multi-tile slides, swipe and keyboard controls, undo, hints and saved best times. No dependencies.</p>
+          <p class="stack">JavaScript, HTML, CSS</p>
+        </article>
+        <article>
+          <h3><a href="https://github.com/jacobparkk/cookie_clicker" target="_blank" rel="noopener">Crumb &amp; Cosmos</a></h3>
+          <p>Incremental bakery game with timing-based click combos, rotating orders, offline earnings, autosave and a prestige loop.</p>
+          <p class="stack">Ruby, Sinatra, JavaScript</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">Jun – Jul 2026</p>
+          <div>
+            <h3>Academic Teacher &amp; Coding Instructor</h3>
+            <p class="where">Summer Academy, Alpharetta, GA</p>
             <ul>
-              <li>Java</li>
-              <li>Python</li>
-              <li>C</li>
-              <li>C++</li>
-              <li>TypeScript and JavaScript</li>
-              <li>CSS</li>
-              <li>Ruby</li>
+              <li>Taught Python, Scratch and Code.org to 100+ elementary and middle school students across a 6-week curriculum.</li>
+              <li>Turned sequencing, loops, conditionals and debugging into game-development and product-design lessons for different age groups.</li>
+              <li>Ran live demos and hands-on troubleshooting while keeping a full classroom on pace.</li>
             </ul>
-          </section>
+          </div>
+        </li>
+        <li>
+          <p class="when">Aug – Dec 2025</p>
+          <div>
+            <h3>Frontend Developer, Movie Ticket Booker</h3>
+            <p class="where">Software Engineering course, UGA<span class="web-only">. <a href="https://github.com/jacobparkk/Movie-Booker1" target="_blank" rel="noopener">repo</a></span></p>
+            <ul>
+              <li>Built a cinema booking workflow supporting 30+ concurrent seat reservations and payment processing, with Java (Spring Boot) and SQL transactions.</li>
+              <li>Built the responsive React and Tailwind frontend from my own Figma designs, including promo codes and email-based authentication.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">Aug – Dec 2025</p>
+          <div>
+            <h3>Developer &amp; Project Manager, BeanStudy</h3>
+            <p class="where">Web Programming course, UGA<span class="web-only">. <a href="https://github.com/jacobparkk/Bean-Study" target="_blank" rel="noopener">repo</a></span></p>
+            <ul>
+              <li>Integrated the Yelp API to show live data for 50+ Athens venues in a React and Tailwind study-spot finder.</li>
+              <li>Wrote TypeScript backend logic for a "surprise me" recommender, plus registration, login and saved locations in MongoDB.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <p class="when">Mar 2023 – Aug 2026</p>
+          <div>
+            <h3>Frontend-Focused Engineer</h3>
+            <p class="where">Saehan TC, Alpharetta, GA / Remote</p>
+            <ul>
+              <li>Built and shipped responsive React components on top of Ruby on Rails REST APIs, serving 100+ active users with real-time event and attendance tracking.</li>
+              <li>Designed UI prototypes in Figma and validated API endpoints in Postman to keep client and server in sync.</li>
+              <li>Tested on device with Xcode while delivering alongside a full-time CS course load.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-          <section>
-            <h3>Leadership and Experience</h3>
-            <dl>
-                <dt>Saehan TC</dt>
-                <dd>2023 – Present</dd>
+    <section class="facts" aria-label="Education, skills and honors">
+      <div>
+        <h2>Education</h2>
+        <h3>University of Georgia</h3>
+        <p>B.S. Computer Science, School of Computing<br>Expected May 2027<br>GPA 3.76</p>
+        <p class="small">Data Structures, Software Engineering, Systems Programming, Computer Networks, Web Programming, Theory of Computing, Evolutionary Computation, Linear Algebra, Discrete Math, Computing Ethics</p>
+      </div>
+      <div>
+        <h2>Skills</h2>
+        <dl>
+          <dt>Languages</dt><dd>Java, Python, C, C++, Ruby, JavaScript, TypeScript, HTML, CSS</dd>
+          <dt>Frameworks</dt><dd>React, Next.js, Ruby on Rails, Spring Boot, Three.js, Expo, Tailwind</dd>
+          <dt>Data &amp; tools</dt><dd>MongoDB, MySQL, Git/GitHub, GitHub Actions, Postman, Figma, Xcode, VS Code, IntelliJ</dd>
+        </dl>
+      </div>
+      <div>
+        <h2>Honors &amp; involvement</h2>
+        <ul class="plain">
+          <li>Dean's List, six consecutive semesters (Fall 2023 – Spring 2026)</li>
+          <li>Kimbo Foundation Scholarship, 2023</li>
+          <li><a href="https://acm.uga.edu/" target="_blank" rel="noopener">UGA ACM</a> member, 2023 – present</li>
+          <li>Saehan Media Team, 2021 – present</li>
+        </ul>
+      </div>
+    </section>
 
-                <dt><a href="https://acm.uga.edu/" target="_blank">UGA ACM Member</a></dt>
-                <dd>2023 – Present</dd>
+  </main>
 
-                <dt>Saehan Media Team</dt>
-                <dd>2021 - Present</dd>
-            </dl>
-          </section>
+  <footer class="wrap">
+    <p>Want to talk? <a href="mailto:jyp20263@uga.edu">Email me</a> or <a href="contact.html">send a message</a>.</p>
+    <p class="small">© 2026 Jacob Park</p>
+  </footer>
 
-          <section>
-            <h3>Projects</h3>
-            
-            <div class="three-col">
-            <div class="card">
-                <h3>Saehan App</h3>
-                <img src="images/SaehanTC_App.jpg" alt="Saehan App Logo" class="vertical-image">
-                <ul>
-                    <li>Building an app for local church to function as a hub for announcements, upcoming events, attendance, rideshares, etc.</li>
-                    <li>Technologies used: Tailwind CSS, Ruby, Figma, and more.</li>
-                </ul>
-            </div>
-
-            <div class="card">
-                <h3>Sliding Block Puzzle</h3>
-                <img src="images/Sliding_Block_Puzzle.jpg" alt="Sliding Block Puzzle Screenshot">
-                <ul>
-                <li>Created a sliding block puzzle game.</li>
-                <li>Technologies used: JavaScript, HTML, and CSS.</li>
-                </ul>
-            </div>
-
-            <div class="card">
-                <h3>Poker Odds Calculator</h3>
-                <img src="images/poker.jpg" alt="Poker Odds Calculator Screenshot">
-                <ul>
-                <li>Developed a poker odds calculator that computes the probabilities of winning based on the player's hand and community cards.</li>
-                <li>Technologies used: Python.</li>
-                </ul>
-            </div>
-            </div>
-            </section>
-
-            <footer>
-                <p>&copy;
-                    <a href="contact.html">Jacob Park</a> 
-                    <a href="https://www.linkedin.com/in/jacob-park-05362732a/" target="_blank">
-                      <i class="fa-brands fa-linkedin"></i>
-                    </a>
-                  </p>
-            </footer>
+  <script>
+    // Headshot puzzle: tiles slide home from a random scramble. Click to replay.
+    const puzzle = document.querySelector('.puzzle');
+    const tiles = [...puzzle.querySelectorAll('.tile')];
+    function scramble() {
+      const order = [0,1,2,3,4,5,6,7].sort(() => Math.random() - 0.5);
+      tiles.slice(0, 8).forEach((t, i) => {
+        const from = order[i];
+        t.style.setProperty('--dx', (from % 3) - (i % 3));
+        t.style.setProperty('--dy', Math.floor(from / 3) - Math.floor(i / 3));
+        t.style.setProperty('--i', i);
+      });
+      tiles[8].style.setProperty('--i', 9);
+      puzzle.classList.remove('play');
+      void puzzle.offsetWidth;
+      puzzle.classList.add('play');
+    }
+    puzzle.addEventListener('click', scramble);
+    scramble();
+  </script>
 </body>
 </html>
-

@@ -1,48 +1,30 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/lPo0jEug)
-# CSS Resume Assignment
+# jacobparkk.github.io
 
-In this assignment, you will style a resume website using CSS. 
+Source for my personal site: **[jacobparkk.github.io](https://jacobparkk.github.io)**
 
----
+I'm a Computer Science student at the University of Georgia (B.S., expected May 2027) building full-stack web apps and interactive 3D experiences in the browser.
 
-## Provided Files
+## What's on the site
 
-- `style.css`: a template css file linked in index.html and contact.html 
-- `index.html`: a template shell with css file linked
-- `contact.html`: a template shell with css file linked
+- **Projects**: PokeEarth, 3D Rubik's Cube Trainer, Sketch-Mon, Riverwise Poker Trainer, and more, each linking to its repository
+- **Experience, education and skills**
+- **CV**: [Jacob_Park_CV.pdf](Jacob_Park_CV.pdf)
+- **Contact**: [contact.html](contact.html)
 
----
-## Part 1: Project Setup
+## Built with
 
-- Copy the contents of your completed `index.html` from the html assignment into the provided `index.html` template. (Keep the link to style.css.)
-- Copy the contents of your completed `contact.html` from the html assignment into the provided `contact.html` template file. (Keep the link to style.css.)
-- Copy the images from your completed html project to the images folder
+Plain HTML and CSS, with a small script for the sliding-tile headshot puzzle. Fonts are self-hosted (Bricolage Grotesque and IBM Plex Serif, both under the SIL Open Font License; see `fonts/`). No build step or framework.
 
-## Part 2: Create!
+## Run locally
 
-Style your cv following these [step-by-step instructions](https://docs.google.com/document/d/1_Zpam8eycWh1wazH-_V9HGNCaHtEF6mf9KnPqqevdew/edit?usp=sharing). (20 pts)
+Open `index.html` in a browser, or serve the folder:
 
-### Part 3: Testing locally
+```sh
+python3 -m http.server 8000
+```
 
-After you have completed the style.css file.  You may run the test scripts locally by:
+GitHub Pages deploys the `main` branch automatically.
 
-1. Install the tools by running:
+## Contact
 
-   `npm install`
-
-2. Run the test scripts:
-   
-   `npm test`
-
-3. Repeat `npm test` until all tests are passed.
-
-### 🧭 Part 4: Publish your cv on your personal GitHub pages
-
-1. **Publish your CV on GitHub pages **
-
-You are to publish your CV to your own GitHub pages site. This is **NOT** your classroom repo created in our CSCI4300-Web-Programming organization. [instructions](https://docs.google.com/document/d/1_Zpam8eycWh1wazH-_V9HGNCaHtEF6mf9KnPqqevdew/edit?usp=sharing) for publishing on GitHub are linked.
-
-2. **Provide the link on the class Google sheet** 
-
-The link to the Google sheet is provided in the instructions sheet linked above.
-
+[jyp20263@uga.edu](mailto:jyp20263@uga.edu) · [LinkedIn](https://www.linkedin.com/in/jyparkk) · [GitHub](https://github.com/jacobparkk)
